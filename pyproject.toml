@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brainseg"
+version = "0.1.0"
+description = "Brain MRI lesion segmentation with U-Net and Vision Transformer models"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "numpy>=1.26", "pillow>=10", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+keras = ["tensorflow>=2.16"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
