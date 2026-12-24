@@ -3,6 +3,8 @@
 Finds lower-grade glioma lesions in brain MRI slices using a U-Net and a Vision
 Transformer (ViT), written in PyTorch, with a Keras U-Net for comparison.
 
+A 3-page summary: [project walkthrough (PDF)](docs/walkthrough.pdf).
+
 ## Results
 
 Trained on 110 patients (LGG MRI Segmentation) with 5-fold cross-validation on a
