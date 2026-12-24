@@ -23,6 +23,13 @@ used for training, tuning or choosing checkpoints.
 - The Keras U-Net was trained on fold 0 only and reached 0.842 validation Dice,
   against 0.850 for the PyTorch U-Net on the same fold.
 
+![FLAIR scan, true lesion outline and U-Net prediction](docs/example.png)
+
+*A held-out test patient: the FLAIR scan, the true outline and the prediction of
+one U-Net (fold 0). This patient was picked for having a middle score, not the
+best one. The slice shown is the one with the largest lesion. Scan from the LGG
+dataset credited below.*
+
 ## How it works
 
 - **Data:** 3-channel slices (pre-contrast, FLAIR, post-contrast), outliers
